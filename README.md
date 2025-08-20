@@ -1,3 +1,5 @@
+
+
 # Cloud provider for Azure
 
 [![Go Report Card](https://goreportcard.com/badge/sigs.k8s.io/cloud-provider-azure)](https://goreportcard.com/report/sigs.k8s.io/cloud-provider-azure)
